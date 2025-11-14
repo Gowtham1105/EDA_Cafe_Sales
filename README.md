@@ -25,7 +25,7 @@ The workflow is broken down into three main stages:
 
 A multi-step process was implemented to transform the raw data into a clean, reliable dataset ready for analysis.
 
-> Type Coercion:
+> Type Conversion:
 Converted Price Per Unit, Quantity, and Transaction Date columns from object to numeric formats.
 Non-numeric text (e.g., 'ERROR') was automatically coerced to NaN (Not a Number) for subsequent handling.
 
